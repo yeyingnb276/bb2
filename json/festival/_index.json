@@ -1,0 +1,37 @@
+[
+ {
+  "key": "newyear",
+  "name": "新年",
+  "emoji": "🧧",
+  "count": 28,
+  "file": "新年.json"
+ },
+ {
+  "key": "yuandan",
+  "name": "元旦",
+  "emoji": "🎊",
+  "count": 27,
+  "file": "元旦.json"
+ },
+ {
+  "key": "midautumn",
+  "name": "中秋",
+  "emoji": "🌕",
+  "count": 26,
+  "file": "中秋.json"
+ },
+ {
+  "key": "duanwu",
+  "name": "端午",
+  "emoji": "🐉",
+  "count": 25,
+  "file": "端午.json"
+ },
+ {
+  "key": "valentine",
+  "name": "情人节",
+  "emoji": "💌",
+  "count": 25,
+  "file": "情人节.json"
+ }
+]

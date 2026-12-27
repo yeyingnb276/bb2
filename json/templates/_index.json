@@ -1,0 +1,659 @@
+[
+ {
+  "id": "heart",
+  "name": "跳动爱心",
+  "emoji": "💗",
+  "tag": "热门",
+  "desc": "千万颗粒子汇聚成一颗为你跳动的心",
+  "bg": "linear-gradient(135deg,#2b1055,#7597de)",
+  "file": "跳动爱心.json"
+ },
+ {
+  "id": "firework",
+  "name": "烟花告白",
+  "emoji": "🎆",
+  "tag": "浪漫",
+  "desc": "夜空为你绽放烟花，每一朵都是告白",
+  "bg": "linear-gradient(135deg,#0f2027,#2c5364)",
+  "file": "烟花告白.json"
+ },
+ {
+  "id": "meteor",
+  "name": "流星雨许愿",
+  "emoji": "🌠",
+  "tag": "唯美",
+  "desc": "划过天际的流星，替我说出那句话",
+  "bg": "linear-gradient(135deg,#0b1d3a,#2a0845)",
+  "file": "流星雨许愿.json"
+ },
+ {
+  "id": "letter",
+  "name": "打字机情书",
+  "emoji": "💌",
+  "tag": "走心",
+  "desc": "一字一句慢慢写出，像手写给你的信",
+  "bg": "linear-gradient(135deg,#fff5f7,#ffe3ec)",
+  "file": "打字机情书.json"
+ },
+ {
+  "id": "rose",
+  "name": "玫瑰花开",
+  "emoji": "🌹",
+  "tag": "浪漫",
+  "desc": "一朵玫瑰为你绽放，花开即是我心意",
+  "bg": "linear-gradient(135deg,#ffe0e6,#ff9aae)",
+  "file": "玫瑰花开.json"
+ },
+ {
+  "id": "ecg",
+  "name": "心跳心动",
+  "emoji": "💓",
+  "tag": "炫技",
+  "desc": "一条只为你跳动的心电图，记录心动瞬间",
+  "bg": "linear-gradient(135deg,#101010,#3a0d1e)",
+  "file": "心跳心动.json"
+ },
+ {
+  "id": "petal",
+  "name": "花瓣飘落",
+  "emoji": "🌸",
+  "tag": "清新",
+  "desc": "满屏花瓣与飘过的弹幕，全是想说的话",
+  "bg": "linear-gradient(135deg,#ffdde8,#c9e7ff)",
+  "file": "花瓣飘落.json"
+ },
+ {
+  "id": "namemosaic",
+  "name": "爱心拼名",
+  "emoji": "💖",
+  "tag": "炫技",
+  "desc": "无数小爱心，拼出那个刻在心上的名字",
+  "bg": "linear-gradient(135deg,#3a0ca3,#f72585)",
+  "file": "爱心拼名.json"
+ },
+ {
+  "id": "starsea",
+  "name": "星海漂流",
+  "emoji": "🌌",
+  "tag": "夜色",
+  "desc": "在流动的星海里，漂向你的那颗星",
+  "bg": "linear-gradient(135deg,#0a0e2a,#1b1b4d 50%,#3d1a5c)",
+  "file": "星海漂流.json"
+ },
+ {
+  "id": "signature",
+  "name": "手写签名",
+  "emoji": "✍️",
+  "tag": "走心",
+  "desc": "一笔一划写下你的名字，像我真的在写",
+  "bg": "linear-gradient(135deg,#fdfbf7,#efe6d8)",
+  "file": "手写签名.json"
+ },
+ {
+  "id": "mirror",
+  "name": "无限镜面",
+  "emoji": "🪞",
+  "tag": "炫技",
+  "desc": "名字在无限镜像中层层延伸，没有尽头",
+  "bg": "linear-gradient(135deg,#0f0c29,#302b63)",
+  "file": "无限镜面.json"
+ },
+ {
+  "id": "hourglass",
+  "name": "时光沙漏",
+  "emoji": "⏳",
+  "tag": "唯美",
+  "desc": "沙子一粒粒落下，每一粒都是我在想你",
+  "bg": "linear-gradient(135deg,#f7e8d3,#e3c39a)",
+  "file": "时光沙漏.json"
+ },
+ {
+  "id": "dandelion",
+  "name": "蒲公英之约",
+  "emoji": "🌼",
+  "tag": "清新",
+  "desc": "吹散蒲公英，每颗种子都带着一句告白",
+  "bg": "linear-gradient(135deg,#e8f5e9,#bfe3d0)",
+  "file": "蒲公英之约.json"
+ },
+ {
+  "id": "aurora",
+  "name": "极光告白",
+  "emoji": "🎐",
+  "tag": "夜色",
+  "desc": "极光在夜空流动，像说不出口的喜欢",
+  "bg": "linear-gradient(135deg,#04121f,#0a3a4a 50%,#123c5a)",
+  "file": "极光告白.json"
+ },
+ {
+  "id": "snow",
+  "name": "初雪情书",
+  "emoji": "❄️",
+  "tag": "唯美",
+  "desc": "第一场雪落下时，我想起的都是你",
+  "bg": "linear-gradient(135deg,#dfe9f3,#a8c0d8)",
+  "file": "初雪情书.json"
+ },
+ {
+  "id": "matrix",
+  "name": "代码雨情书",
+  "emoji": "💻",
+  "tag": "炫技",
+  "desc": "在绿色代码雨里，藏着你的名字",
+  "bg": "linear-gradient(135deg,#000,#0a2a12)",
+  "file": "代码雨情书.json"
+ },
+ {
+  "id": "constellation",
+  "name": "星座连线",
+  "emoji": "✨",
+  "tag": "夜色",
+  "desc": "把星星连成一颗心，挂在只为你的夜空",
+  "bg": "linear-gradient(135deg,#0b1026,#241b4d 50%,#451a55)",
+  "file": "星座连线.json"
+ },
+ {
+  "id": "ferris",
+  "name": "摩天轮",
+  "emoji": "🎡",
+  "tag": "浪漫",
+  "desc": "摩天轮转到最高点时，我想和你在一起",
+  "bg": "linear-gradient(135deg,#ffe3ec,#b8d8ff)",
+  "file": "摩天轮.json"
+ },
+ {
+  "id": "ripple",
+  "name": "心动涟漪",
+  "emoji": "💧",
+  "tag": "清新",
+  "desc": "每点一下，心里就多一圈涟漪",
+  "bg": "linear-gradient(135deg,#e0f2fe,#f5d0fe)",
+  "file": "心动涟漪.json"
+ },
+ {
+  "id": "moon",
+  "name": "月亮潮汐",
+  "emoji": "🌙",
+  "tag": "夜色",
+  "desc": "月亮引起潮汐，你引起我的心动",
+  "bg": "linear-gradient(135deg,#0c1445,#1c3f6e 50%,#2a6f97)",
+  "file": "月亮潮汐.json"
+ },
+ {
+  "id": "bubble",
+  "name": "心愿气泡",
+  "emoji": "🫧",
+  "tag": "清新",
+  "desc": "每个泡泡里，都装着一个关于你的愿望",
+  "bg": "linear-gradient(135deg,#dff6ff,#e9d8ff)",
+  "file": "心愿气泡.json"
+ },
+ {
+  "id": "album",
+  "name": "旋转相册",
+  "emoji": "🖼️",
+  "tag": "走心",
+  "desc": "3D 旋转的卡片，每一面都是一句心里话",
+  "bg": "linear-gradient(135deg,#fff1e6,#ffd6e0)",
+  "file": "旋转相册.json"
+ },
+ {
+  "id": "countdown",
+  "name": "相遇倒计时",
+  "emoji": "⏰",
+  "tag": "热门",
+  "desc": "从认识你那天起，每一秒都值得被记住",
+  "bg": "linear-gradient(135deg,#1e1b4b,#4c1d95 50%,#831843)",
+  "file": "相遇倒计时.json"
+ },
+ {
+  "id": "danmaku",
+  "name": "弹幕告白",
+  "emoji": "💬",
+  "tag": "热门",
+  "desc": "满屏滚动的弹幕，全是我没说出口的话",
+  "bg": "linear-gradient(135deg,#111827,#1f2937 50%,#374151)",
+  "file": "弹幕告白.json"
+ },
+ {
+  "id": "balloon",
+  "name": "气球升空",
+  "emoji": "🎈",
+  "tag": "浪漫",
+  "desc": "气球带着我的心意，一路飞到云端",
+  "bg": "linear-gradient(135deg,#cfeaff,#ffd6e8)",
+  "file": "气球升空.json"
+ },
+ {
+  "id": "firefly",
+  "name": "萤火之森",
+  "emoji": "🌲",
+  "tag": "夜色",
+  "desc": "夏夜森林里的萤火虫，像我小心翼翼的喜欢",
+  "bg": "linear-gradient(135deg,#052e16,#14532d 50%,#0f3b2e)",
+  "file": "萤火之森.json"
+ },
+ {
+  "id": "breath",
+  "name": "呼吸光晕",
+  "emoji": "🫀",
+  "tag": "唯美",
+  "desc": "一呼一吸的光晕，像安静而确定的爱",
+  "bg": "linear-gradient(135deg,#1a1a2e,#16213e)",
+  "file": "呼吸光晕.json"
+ },
+ {
+  "id": "lighthouse",
+  "name": "灯塔守候",
+  "emoji": "🗼",
+  "tag": "走心",
+  "desc": "无论你多晚回来，我的灯都为你亮着",
+  "bg": "linear-gradient(135deg,#0c4a6e,#075985 50%,#0f172a)",
+  "file": "灯塔守候.json"
+ },
+ {
+  "id": "puzzle",
+  "name": "拼图心意",
+  "emoji": "🧩",
+  "tag": "炫技",
+  "desc": "碎片一块块归位，拼出完整的告白",
+  "bg": "linear-gradient(135deg,#4c1d95,#7e22ce 50%,#be185d)",
+  "file": "拼图心意.json"
+ },
+ {
+  "id": "train",
+  "name": "银河列车",
+  "emoji": "🚂",
+  "tag": "夜色",
+  "desc": "开往银河的列车，终点站写的是你的名字",
+  "bg": "linear-gradient(135deg,#0b1026,#312e81 50%,#1e1b4b)",
+  "file": "银河列车.json"
+ },
+ {
+  "id": "gacha",
+  "name": "心动扭蛋",
+  "emoji": "🥚",
+  "tag": "热门",
+  "desc": "扭开蛋壳，掉出来的全是对你的喜欢",
+  "bg": "linear-gradient(135deg,#fef3c7,#fbcfe8)",
+  "file": "心动扭蛋.json"
+ },
+ {
+  "id": "envelop",
+  "name": "信封开启",
+  "emoji": "✉️",
+  "tag": "走心",
+  "desc": "慢慢拆开这封信，里面全是我的心里话",
+  "bg": "linear-gradient(135deg,#fdf2e9,#f6dcc8)",
+  "file": "信封开启.json"
+ },
+ {
+  "id": "polaroid",
+  "name": "拍立得瞬间",
+  "emoji": "📷",
+  "tag": "走心",
+  "desc": "一张慢慢显影的照片，和一句没说够的话",
+  "bg": "linear-gradient(135deg,#f7e7d3,#e5c9b8)",
+  "photo": true,
+  "file": "拍立得瞬间.json"
+ },
+ {
+  "id": "film",
+  "name": "胶片记忆",
+  "emoji": "🎞️",
+  "tag": "唯美",
+  "desc": "一格一格，都是关于你的片段",
+  "bg": "linear-gradient(135deg,#1b1b22,#3b3340)",
+  "photo": true,
+  "file": "胶片记忆.json"
+ },
+ {
+  "id": "postcard",
+  "name": "明信片寄情",
+  "emoji": "💌",
+  "tag": "浪漫",
+  "desc": "贴好邮票，把整片温柔寄给你",
+  "bg": "linear-gradient(135deg,#fde8ef,#e9d9f3)",
+  "photo": true,
+  "file": "明信片寄情.json"
+ },
+ {
+  "id": "moonframe",
+  "name": "月亮相框",
+  "emoji": "🌙",
+  "tag": "夜色",
+  "desc": "把你的样子，放进今晚的月亮里",
+  "bg": "linear-gradient(135deg,#101634,#2d3a6b)",
+  "photo": true,
+  "file": "月亮相框.json"
+ },
+ {
+  "id": "ticket",
+  "name": "心动车票",
+  "emoji": "🎫",
+  "tag": "清新",
+  "desc": "一张开往你心里的单程票",
+  "bg": "linear-gradient(135deg,#ffe9c9,#ffd0dc)",
+  "photo": true,
+  "file": "心动车票.json"
+ },
+ {
+  "id": "bottle",
+  "name": "漂流瓶",
+  "emoji": "🫙",
+  "tag": "唯美",
+  "desc": "把话装进瓶子，让它漂到你手里",
+  "bg": "linear-gradient(135deg,#0d3b52,#1d8aa0)",
+  "photo": true,
+  "file": "漂流瓶.json"
+ },
+ {
+  "id": "neon",
+  "name": "霓虹告白",
+  "emoji": "🌃",
+  "tag": "夜色",
+  "desc": "整条街的灯，都在替我说喜欢你",
+  "bg": "linear-gradient(135deg,#120a26,#3b1150)",
+  "file": "霓虹告白.json"
+ },
+ {
+  "id": "rain",
+  "name": "雨窗写字",
+  "emoji": "🌧️",
+  "tag": "清新",
+  "desc": "雨落在玻璃上，我把你的名字写了又写",
+  "bg": "linear-gradient(135deg,#314a5a,#7d9aa8)",
+  "file": "雨窗写字.json"
+ },
+ {
+  "id": "origami",
+  "name": "千纸鹤",
+  "emoji": "🕊️",
+  "tag": "走心",
+  "desc": "折一千只纸鹤，每只都写着你的名字",
+  "bg": "linear-gradient(135deg,#fdf3e3,#f6d9dd)",
+  "file": "千纸鹤.json"
+ },
+ {
+  "id": "vinyl",
+  "name": "黑胶唱片",
+  "emoji": "💿",
+  "tag": "热门",
+  "desc": "把这首歌，循环到地老天荒",
+  "bg": "linear-gradient(135deg,#1a1a1e,#4a2f3d)",
+  "file": "黑胶唱片.json"
+ },
+ {
+  "id": "wallnotes",
+  "name": "便签墙",
+  "emoji": "🗒️",
+  "tag": "走心",
+  "desc": "满墙便签慢慢落下，每张写什么由你定",
+  "bg": "",
+  "photo": true,
+  "custom": "wall",
+  "file": "便签墙.json"
+ },
+ {
+  "id": "gift",
+  "name": "神秘礼物",
+  "emoji": "😈",
+  "tag": "炫技",
+  "desc": "点开礼物，满屏弹窗都是藏不住的喜欢",
+  "bg": "",
+  "photo": true,
+  "custom": "gift",
+  "file": "神秘礼物.json"
+ },
+ {
+  "id": "bday1",
+  "name": "生日粒子",
+  "emoji": "🎂",
+  "tag": "清新",
+  "desc": "万千粒子汇聚成你指定的那句话",
+  "bg": "",
+  "photo": true,
+  "custom": "particle",
+  "file": "生日粒子.json"
+ },
+ {
+  "id": "bdaycake",
+  "name": "生日蛋糕",
+  "emoji": "🎈",
+  "tag": "浪漫",
+  "desc": "输入口令打开蛋糕，打字机慢慢读出祝福",
+  "bg": "",
+  "custom": "cake",
+  "file": "生日蛋糕.json"
+ },
+ {
+  "id": "fireworks2",
+  "name": "烟花倒计时",
+  "emoji": "🎆",
+  "tag": "热门",
+  "desc": "倒计时结束后，烟花把一句句话拼给你看",
+  "bg": "",
+  "custom": "countdown",
+  "file": "烟花倒计时.json"
+ },
+ {
+  "id": "ny_firework",
+  "name": "除夕烟花",
+  "emoji": "🎆",
+  "tag": "节日",
+  "desc": "整夜烟花为你绽开，金红里迎来新岁",
+  "bg": "linear-gradient(135deg,#3b0713,#8d1b22 55%,#c9822c)",
+  "group": "festival",
+  "festival": "新年",
+  "file": "除夕烟花.json"
+ },
+ {
+  "id": "ny_lantern",
+  "name": "灯笼长街",
+  "emoji": "🏮",
+  "tag": "节日",
+  "desc": "一排摇曳的红灯笼，把归家的路照暖",
+  "bg": "linear-gradient(135deg,#4a0d18,#a8322b 60%,#e8a24a)",
+  "group": "festival",
+  "festival": "新年",
+  "file": "灯笼长街.json"
+ },
+ {
+  "id": "ny_fu",
+  "name": "福字流光",
+  "emoji": "🧧",
+  "tag": "节日",
+  "desc": "金边福字缓缓旋转，流光扫过新岁",
+  "bg": "linear-gradient(135deg,#7a0f1c,#c3372c 55%,#f0b45a)",
+  "group": "festival",
+  "festival": "新年",
+  "file": "福字流光.json"
+ },
+ {
+  "id": "ny_countdown",
+  "name": "迎新倒计时",
+  "emoji": "⏳",
+  "tag": "节日",
+  "desc": "倒数三二一，金色彩带炸开新的一年",
+  "bg": "linear-gradient(135deg,#1b0b2e,#7a1630 55%,#d08a34)",
+  "group": "festival",
+  "festival": "新年",
+  "file": "迎新倒计时.json"
+ },
+ {
+  "id": "yd_sunrise",
+  "name": "元旦晨光",
+  "emoji": "🌅",
+  "tag": "节日",
+  "desc": "新岁第一缕晨光，落在山与云的边上",
+  "bg": "linear-gradient(180deg,#1d3b6e,#c96f8b 55%,#ffc98a)",
+  "group": "festival",
+  "festival": "元旦",
+  "file": "元旦晨光.json"
+ },
+ {
+  "id": "yd_calendar",
+  "name": "日历翻页",
+  "emoji": "📅",
+  "tag": "节日",
+  "desc": "日历轻轻一翻，第一页写着一月一日",
+  "bg": "linear-gradient(135deg,#243b63,#5f7fae 55%,#c8d9ef)",
+  "group": "festival",
+  "festival": "元旦",
+  "file": "日历翻页.json"
+ },
+ {
+  "id": "yd_balloon",
+  "name": "星愿气球",
+  "emoji": "🎈",
+  "tag": "节日",
+  "desc": "心愿挂在气球上，慢慢升进新年的天",
+  "bg": "linear-gradient(180deg,#2b4a86,#8fa9d4 55%,#f3d9c4)",
+  "group": "festival",
+  "festival": "元旦",
+  "file": "星愿气球.json"
+ },
+ {
+  "id": "yd_2027",
+  "name": "新年序章",
+  "emoji": "✨",
+  "tag": "节日",
+  "desc": "万千星子汇聚，写成新岁的第一个数字",
+  "bg": "linear-gradient(135deg,#0a1230,#273b7a 55%,#6e63b8)",
+  "group": "festival",
+  "festival": "元旦",
+  "file": "新年序章.json"
+ },
+ {
+  "id": "ma_moon",
+  "name": "满月团圆",
+  "emoji": "🌕",
+  "tag": "节日",
+  "desc": "一轮满月照着水面，也照着两地的人",
+  "bg": "linear-gradient(180deg,#0c1836,#23406c 60%,#3a628c)",
+  "group": "festival",
+  "festival": "中秋",
+  "file": "满月团圆.json"
+ },
+ {
+  "id": "ma_osmanthus",
+  "name": "桂花飘落",
+  "emoji": "🌸",
+  "tag": "节日",
+  "desc": "桂花落肩的夜里，玉兔也放轻了脚步",
+  "bg": "linear-gradient(180deg,#1d2a44,#6a5a63 55%,#c39a6a)",
+  "group": "festival",
+  "festival": "中秋",
+  "file": "桂花飘落.json"
+ },
+ {
+  "id": "ma_frame",
+  "name": "月宫笺",
+  "emoji": "🐇",
+  "tag": "节日",
+  "desc": "把想说的话，写进今晚这一轮月里",
+  "bg": "linear-gradient(135deg,#101b38,#3a4f7d 55%,#a98b63)",
+  "group": "festival",
+  "festival": "中秋",
+  "file": "月宫笺.json"
+ },
+ {
+  "id": "ma_lanterns",
+  "name": "千里共月",
+  "emoji": "🏮",
+  "tag": "节日",
+  "desc": "孔明灯一盏盏升起，替人间把想念送远",
+  "bg": "linear-gradient(180deg,#0a1230,#27345f 60%,#6c5a72)",
+  "group": "festival",
+  "festival": "中秋",
+  "file": "千里共月.json"
+ },
+ {
+  "id": "dw_dragon",
+  "name": "龙舟竞渡",
+  "emoji": "🐉",
+  "tag": "节日",
+  "desc": "鼓声一起，整条江都醒了",
+  "bg": "linear-gradient(180deg,#0d2f3a,#2e6f6b 55%,#a8c8ae)",
+  "group": "festival",
+  "festival": "端午",
+  "file": "龙舟竞渡.json"
+ },
+ {
+  "id": "dw_ink",
+  "name": "粽香水墨",
+  "emoji": "🍃",
+  "tag": "节日",
+  "desc": "宣纸上晕开一叶青，粽香就到了",
+  "bg": "linear-gradient(135deg,#e9e4d5,#c9d3bd 55%,#8ba58c)",
+  "group": "festival",
+  "festival": "端午",
+  "file": "粽香水墨.json"
+ },
+ {
+  "id": "dw_grass",
+  "name": "艾草清风",
+  "emoji": "🌿",
+  "tag": "节日",
+  "desc": "门楣一束艾，替一家人守着整个夏天",
+  "bg": "linear-gradient(135deg,#1d4a3f,#4f8c6b 55%,#b9d6a6)",
+  "group": "festival",
+  "festival": "端午",
+  "file": "艾草清风.json"
+ },
+ {
+  "id": "dw_stars",
+  "name": "楚辞星河",
+  "emoji": "✨",
+  "tag": "节日",
+  "desc": "竖排的字，落进一整条楚地的星河",
+  "bg": "linear-gradient(180deg,#071c26,#15414a 55%,#3c7469)",
+  "group": "festival",
+  "festival": "端午",
+  "file": "楚辞星河.json"
+ },
+ {
+  "id": "va_rose",
+  "name": "玫瑰星海",
+  "emoji": "🌹",
+  "tag": "节日",
+  "desc": "花瓣落进星海，今夜只讲一件事",
+  "bg": "linear-gradient(135deg,#1a0a2e,#6a1f4a 55%,#c25a72)",
+  "group": "festival",
+  "festival": "情人节",
+  "file": "玫瑰星海.json"
+ },
+ {
+  "id": "va_galaxy",
+  "name": "心动银河",
+  "emoji": "💫",
+  "tag": "节日",
+  "desc": "两颗心在星轨里，慢慢靠到一起",
+  "bg": "linear-gradient(135deg,#080d2c,#2c2a6e 55%,#8a4a9c)",
+  "group": "festival",
+  "festival": "情人节",
+  "file": "心动银河.json"
+ },
+ {
+  "id": "va_letter",
+  "name": "情书折页",
+  "emoji": "💌",
+  "tag": "节日",
+  "desc": "信封一层层打开，话慢慢读给你",
+  "bg": "linear-gradient(135deg,#f3d9d0,#d98f96 55%,#7a3d5c)",
+  "group": "festival",
+  "festival": "情人节",
+  "file": "情书折页.json"
+ },
+ {
+  "id": "va_neon",
+  "name": "霓虹心动",
+  "emoji": "💗",
+  "tag": "节日",
+  "desc": "灯管亮起来，整条街都在替我说喜欢",
+  "bg": "linear-gradient(180deg,#120a2b,#4b1a5e 55%,#ff5f8d)",
+  "group": "festival",
+  "festival": "情人节",
+  "file": "霓虹心动.json"
+ }
+]
