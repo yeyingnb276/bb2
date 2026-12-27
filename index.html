@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>夜影表白代码生成站</title>
+<link rel="icon" type="image/jpeg" href="img/tb.jpg">
+<link rel="apple-touch-icon" href="img/tb.jpg">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/theme.css">
+</head>
+</head>
+<body>
+<div class="app">
+  <div class="screen">
+    <div class="wall-layer" id="wallLayer">
+      <img class="wl" id="wlImgA" alt=""><img class="wl" id="wlImgB" alt="">
+      <video class="wl" id="wlVidA" muted loop playsinline preload="auto" disablepictureinpicture></video>
+      <video class="wl" id="wlVidB" muted loop playsinline preload="auto" disablepictureinpicture></video>
+    </div>
+    <div class="wall-veil" id="wallVeil"></div>
+    <canvas id="fxCanvas"></canvas>
+    <div class="statusbar" id="statusbar">
+      <div id="clock">9:41</div>
+    </div>
+
+    <div class="navbar" id="navbar">
+      <div class="nav-left" id="navLeft"><div class="nav-back" id="navBack" style="display:none"></div></div>
+      <div class="title" id="navTitle">夜影表白代码生成站</div>
+      <div class="nav-right" id="navRight">
+        <div class="theme-dot" id="btnThemeMobile">🎨</div>
+        <div class="slogan">与光同晨，亦染星辰</div>
+        <div class="headnav" id="headNav">
+          <a data-tab="home">模板</a>
+          <a data-tab="works">我的制作</a>
+          <a data-tab="music">音乐库</a>
+          <a data-tab="theme">主题</a>
+        </div>
+        <img class="avatar" id="avatar" src="img/tb.jpg" alt="夜影">
+        <div class="capsule" id="capsule"><span>· · ·</span><span>◍</span></div>
+      </div>
+    </div>
+
+    <div class="pages">
+      <!-- HOME -->
+      <div class="page active" id="page-home">
+        <div class="hero">
+          <h1>🌙 夜影表白代码生成站</h1>
+          <p><b id="tplNum">32</b> 款心动模板 · 写下专属文字 · 配上你的歌<br>一键生成只属于你们的表白网页</p>
+          <div class="row1">
+            <div class="meta">🎁 已生成 <b id="mkCount">0</b> 份 · 存至 <b>scdwy</b></div>
+            <div class="mbtn" id="btnMusicLib">🎵 音乐库 (<b id="msNum">0</b>)</div>
+            <div class="mbtn" id="btnQuoteLibHome">✨ 名言库 (<b id="qNum">0</b>)</div>
+            <div class="mbtn" id="btnLoveLibHome">💌 表白语库 (<b id="lNum">0</b>)</div>
+            <div class="mbtn" id="btnThemeHome">🎨 站点主题 / 壁纸 / 特效</div>
+          </div>
+        </div>
+        <div class="cats" id="cats"></div>
+        <div class="fest-bar" id="festBar"></div>
+        <div class="section-title"><h2>选择模板</h2><small id="tplCount"></small></div>
+        <div class="grid" id="tplGrid"></div>
+        <div class="tips">
+          <b>玩法：</b>选模板 → 填名字和想说的话 → 挑一首歌 → 生成表白页 → 存到 <b>scdwy</b> 或打包下载 💌<br>
+          <b>音乐：</b>把 mp3/m4a 放进网页同目录的 <b>yy</b> 文件夹，或直接在「音乐库」里上传。带音乐的网页会打包成 zip，解压后打开 html 即可播放。<br>
+          <b>文案：</b>内置 <b>500+</b> 名言与 <b>200+</b> 表白语（短 / 中 / 长三档），可在制作页挑选、随机或搜索；名言还能一键附在生成页底部。<br>
+          <b>专属制作：</b>便签墙、神秘礼物、生日粒子、生日蛋糕、烟花倒计时各有独立制作页，配置项按玩法定制。<br>
+          <b>主题：</b>右上角 🎨 可切 3 套站点 UI（少女风毛玻璃 / 少年风液态玻璃 / 自定义壁纸），内置 <b>24</b> 款壁纸在 <b>bz/静态/</b> 与 <b>bz/动态/</b>（含你准备的 16 张），还能开飘雪、落花、流星、极光、烟花特效。<br>
+          <b>提示：</b>所有内容只保存在你自己设备上，不上传任何服务器。
+        </div>
+      </div>
+
+      <!-- EDIT -->
+      <div class="page" id="page-edit">
+        <div class="edit-scroll">
+        <div class="edit-wrap">
+          <div class="edit-col-l">
+            <div class="preview-box">
+              <div class="preview-head">
+                <div class="l" id="editTplName">模板预览</div>
+                <div class="r">实时预览 · 跟随输入变化</div>
+              </div>
+              <div class="screen-mini"><iframe id="miniPreview" src="about:blank"></iframe></div>
+              <div class="pv-tip">🌙 右侧改内容，左边马上变 · 下滑不影响底部按钮</div>
+            </div>
+          </div>
+          <div class="edit-col-r">
+
+            <div class="form-card std-card">
+              <div class="fc-head"><span class="fc-no">①</span><span class="fc-t">写下心意</span><small>会显示在页面最醒目的位置</small></div>
+              <div class="form">
+                <div class="row">
+                  <label>TA 的名字</label>
+                  <div class="field"><input id="f-to" placeholder="例如：小可爱" maxlength="12"><div class="hint">出现在使用模板的标题位置</div></div>
+                </div>
+                <div class="row">
+                  <label>你的名字</label>
+                  <div class="field"><input id="f-from" placeholder="例如：夜影" maxlength="12"><div class="hint">作为落款出现在结尾</div></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-card std-card">
+              <div class="fc-head"><span class="fc-no">②</span><span class="fc-t">想说的话</span><small id="msgCount">0 字</small></div>
+              <div class="fc-tools love-only">
+                <div class="seg" id="lvSeg"><span data-lv="short" class="on">短</span><span data-lv="medium">中</span><span data-lv="long">长</span></div>
+                <span class="grow"></span>
+                <div class="dice" id="btnDice">🎲 换一句</div>
+                <div class="dice alt" id="btnLoveLib">📚 表白语库</div>
+              </div>
+              <div class="form">
+                <div class="row">
+                  <label>正文文案</label>
+                  <div class="field">
+                    <textarea id="f-msg" placeholder="写下你想对 TA 说的话…"></textarea>
+                    <div class="fmeta"><div class="hint" style="margin:0">支持换行，建议 2~4 句；也可以从库里挑一句</div></div>
+                  </div>
+                </div>
+              </div>
+              <div class="quick love-only" id="quickPicks"></div>
+            </div>
+
+            <div class="form-card std-card love-only">
+              <div class="fc-head"><span class="fc-no">③</span><span class="fc-t">名言点缀</span><small>附在生成页底部</small><span class="grow"></span><div class="switch on" id="quoteSw"></div></div>
+              <div class="quote-pick" id="quoteBox">
+                <div class="qp-text" id="qpText">还没有选名言，点「名言库」挑一句</div>
+                <div class="qp-author" id="qpAuthor"></div>
+                <div class="qp-acts"><div class="dice" id="btnQuoteLib">✨ 名言库</div><div class="dice alt" id="btnQuoteRand">🎲 换一条</div></div>
+              </div>
+            </div>
+
+            <div class="form-card std-card">
+              <div class="fc-head"><span class="fc-no">④</span><span class="fc-t">主色调</span><small id="colorNow">#ff4d6d</small></div>
+              <div class="form">
+                <div class="row"><label>主题色</label><div class="field"><div class="colors" id="colorPick"></div></div></div>
+              </div>
+            </div>
+
+            <!-- ===== 节日语录（仅节日模板） ===== -->
+            <div class="form-card fest-card" style="display:none">
+              <div class="fc-head"><span class="fc-no">🎊</span><span class="fc-t">节日语录</span><small id="festCardLabel">只在制作时选取</small></div>
+              <div class="quote-pick" id="festBox">
+                <div class="qp-text" id="festNow">还没挑语录，点「挑一句节日祝福」选一句</div>
+                <div class="qp-acts"><div class="dice" id="btnFestLib">📜 挑一句节日祝福</div><div class="dice alt" id="btnFestRand">🎲 换一条</div></div>
+              </div>
+            </div>
+
+            <!-- ===== ① 便签墙专属 ===== -->
+            <div class="form-card tpl-card" data-for="wall" style="display:none">
+              <div class="fc-head"><span class="fc-no">🗒️</span><span class="fc-t">便签墙制作</span><small>一张一张贴满屏幕</small></div>
+              <div class="form">
+                <div class="row"><label>便签抬头</label><div class="field">
+                  <input data-cfg="to" placeholder="例如：小可爱" maxlength="12">
+                  <div class="hint">写在每张便签的小标题上：给 TA 的便签</div>
+                </div></div>
+                <div class="row"><label>便签文案</label><div class="field">
+                  <textarea data-cfg="walllines" class="cust-lines" placeholder="每行一条，例如：&#10;多喝水哦&#10;今天也要开心&#10;记得想我"></textarea>
+                  <div class="hint">每行一条便签；留空则用内置 16 句温暖提醒</div>
+                </div></div>
+                <div class="row"><label>便签配色</label><div class="field">
+                  <div class="seg cseg" data-cfg="wallpalette"><span data-v="bright" class="on">缤纷</span><span data-v="warm">暖阳</span><span data-v="cool">清冷</span><span data-v="pink">粉紫</span><span data-v="green">青绿</span></div>
+                  <div class="hint">决定满墙便签的纸张颜色</div>
+                </div></div>
+                <div class="row"><label>初始张数</label><div class="field">
+                  <input data-cfg="wallinit" type="number" min="3" max="60" value="30">
+                  <div class="hint">3~60 张，开场一次性铺开</div>
+                </div></div>
+                <div class="row"><label>出现间隔</label><div class="field">
+                  <input data-cfg="wallinterval" type="number" min="120" max="3000" value="400">
+                  <div class="hint">毫秒；越小便签冒得越快（120~3000）</div>
+                </div></div>
+              </div>
+            </div>
+
+            <!-- ===== ② 神秘礼物专属 ===== -->
+            <div class="form-card tpl-card" data-for="gift" style="display:none">
+              <div class="fc-head"><span class="fc-no">😈</span><span class="fc-t">礼物弹窗制作</span><small>点开就是满屏心意</small></div>
+              <div class="form">
+                <div class="row"><label>开场标题</label><div class="field">
+                  <input data-cfg="giftitle" placeholder="神秘礼物" maxlength="20">
+                  <div class="hint">第一个对话框的标题，也是网页标题</div>
+                </div></div>
+                <div class="row"><label>开场提示</label><div class="field">
+                  <input data-cfg="giftintro" placeholder="这里有一份礼物，确定要打开吗？" maxlength="40">
+                  <div class="hint">点「确定」之前看到的那句话</div>
+                </div></div>
+                <div class="row"><label>弹窗短句</label><div class="field">
+                  <textarea data-cfg="giftlines" class="cust-lines" placeholder="每行一句，例如：&#10;我想你了&#10;别熬夜&#10;你超棒的"></textarea>
+                  <div class="hint">每行一句，叠加到内置 16 句上随机弹出</div>
+                </div></div>
+                <div class="row"><label>弹窗抬头</label><div class="field">
+                  <input data-cfg="gifttag" placeholder="提示" maxlength="10">
+                  <div class="hint">每个小窗口左上角的小字</div>
+                </div></div>
+                <div class="row"><label>弹窗配色</label><div class="field">
+                  <div class="seg cseg" data-cfg="giftpalette"><span data-v="all" class="on">全彩</span><span data-v="warm">暖色</span><span data-v="cool">冷色</span><span data-v="pink">粉系</span></div>
+                </div></div>
+                <div class="row"><label>出场方向</label><div class="field">
+                  <div class="seg cseg" data-cfg="giftanim"><span data-v="all" class="on">八方</span><span data-v="vert">上下</span><span data-v="horiz">左右</span><span data-v="corner">四角</span></div>
+                </div></div>
+                <div class="row"><label>轰炸速度</label><div class="field">
+                  <div class="seg cseg" data-cfg="giftspeed"><span data-v="220">温柔</span><span data-v="100" class="on">标准</span><span data-v="45">轰炸</span></div>
+                  <div class="hint">每隔多少毫秒冒出一个窗口</div>
+                </div></div>
+                <div class="row"><label>弹窗总数</label><div class="field">
+                  <input data-cfg="giftmax" type="number" min="20" max="800" value="420">
+                  <div class="hint">20~800 个，到数自动停，不会卡死页面</div>
+                </div></div>
+              </div>
+            </div>
+
+            <!-- ===== ③ 生日粒子专属 ===== -->
+            <div class="form-card tpl-card" data-for="particle" style="display:none">
+              <div class="fc-head"><span class="fc-no">🎂</span><span class="fc-t">粒子拼字制作</span><small>烟花把字写在夜空里</small></div>
+              <div class="form">
+                <div class="row"><label>大字内容</label><div class="field">
+                  <input data-cfg="ptext" placeholder="生日快乐" maxlength="10">
+                  <div class="hint">建议 2~6 字；太宽会自动缩小字号</div>
+                </div></div>
+                <div class="row"><label>粒子配色</label><div class="field">
+                  <div class="seg cseg" data-cfg="phue"><span data-v="rainbow" class="on">彩虹</span><span data-v="gold">暖金</span><span data-v="pink">粉红</span><span data-v="ice">冰蓝</span><span data-v="fire">焰红</span></div>
+                </div></div>
+                <div class="row"><label>粒子密度</label><div class="field">
+                  <div class="seg cseg" data-cfg="pfid"><span data-v="2">细腻</span><span data-v="3" class="on">标准</span><span data-v="5">精简</span></div>
+                  <div class="hint">越细腻粒子越多，字越实</div>
+                </div></div>
+                <div class="row"><label>发射频率</label><div class="field">
+                  <input data-cfg="prate" type="number" min="4" max="50" value="15">
+                  <div class="hint">每几帧放一束烟花，4~50，越小越密</div>
+                </div></div>
+                <div class="row"><label>底部落款</label><div class="field">
+                  <textarea data-cfg="msg" class="cust-lines" placeholder="写一句想说的话，显示在页面底部"></textarea>
+                  <div class="hint">会连同 TA 的名字、你的名字一起出现在下方</div>
+                </div></div>
+              </div>
+            </div>
+
+            <!-- ===== ④ 生日蛋糕专属 ===== -->
+            <div class="form-card tpl-card" data-for="cake" style="display:none">
+              <div class="fc-head"><span class="fc-no">🎈</span><span class="fc-t">蛋糕解锁制作</span><small>口令对了才点蜡烛</small></div>
+              <div class="form">
+                <div class="row"><label>口令问题</label><div class="field">
+                  <input data-cfg="cakequestion" placeholder="今天过生日的小可爱叫什么名字" maxlength="40">
+                  <div class="hint">显示在输入框里的提示语</div>
+                </div></div>
+                <div class="row"><label>口令答案</label><div class="field">
+                  <input data-cfg="cakeanswer" placeholder="留空 = 随便输入都能打开" maxlength="20">
+                  <div class="hint">填了就必须一字不差才出现「打开」按钮</div>
+                </div></div>
+                <div class="row"><label>蛋糕页标题</label><div class="field">
+                  <input data-cfg="caketitle" placeholder="祝 TA 生日快乐" maxlength="30">
+                  <div class="hint">蛋糕吹灭后，祝福页上方的大标题</div>
+                </div></div>
+                <div class="row"><label>蛋糕祝福</label><div class="field">
+                  <textarea data-cfg="cakewishes" class="cust-lines" placeholder="甜甜的蛋糕，甜甜的祝福……"></textarea>
+                  <div class="hint">蛋糕页面下方那段话</div>
+                </div></div>
+                <div class="row"><label>正文文案</label><div class="field">
+                  <textarea data-cfg="cakemsg" class="cust-lines" placeholder="最后用打字机慢慢读出来的那段话"></textarea>
+                  <div class="hint">支持换行；留空则沿用蛋糕祝福</div>
+                </div></div>
+                <div class="row"><label>打字效果</label><div class="field">
+                  <div class="seg cseg" data-cfg="caketyped"><span data-v="on" class="on">逐字打出</span><span data-v="off">直接显示</span></div>
+                </div></div>
+                <div class="row"><label>打字光标</label><div class="field">
+                  <div class="seg cseg" data-cfg="cakecursor"><span data-v="cursor_heart" class="on">❤</span><span data-v="cursor_star">★</span><span data-v="cursor_music">♫</span><span data-v="cursor_sub">_</span></div>
+                </div></div>
+              </div>
+            </div>
+
+            <!-- ===== ⑤ 烟花倒计时专属 ===== -->
+            <div class="form-card tpl-card" data-for="countdown" style="display:none">
+              <div class="fc-head"><span class="fc-no">🎆</span><span class="fc-t">烟花倒计时制作</span><small>倒数结束，一句句说给你听</small></div>
+              <div class="form">
+                <div class="row"><label>TA 的名字</label><div class="field">
+                  <input data-cfg="to" placeholder="例如：小可爱" maxlength="12">
+                  <div class="hint">出现在网页标题里</div>
+                </div></div>
+                <div class="row"><label>倒计时秒数</label><div class="field">
+                  <input data-cfg="cdsec" type="number" min="1" max="30" value="6">
+                  <div class="hint">1~30 秒；开场先倒数，结束后开始放烟花文字</div>
+                </div></div>
+                <div class="row"><label>逐句内容</label><div class="field">
+                  <textarea data-cfg="cdlines" class="cd-lines" placeholder="每行一句，例如：&#10;其实我一直都&#10;想对你说"></textarea>
+                  <div class="hint">每行一句，烟花粒子会一句一句把字拼出来</div>
+                </div></div>
+                <div class="row"><label>每句停留</label><div class="field">
+                  <input data-cfg="cddelay" type="number" min="800" max="8000" value="3500">
+                  <div class="hint">毫秒，800~8000；决定整段告白的节奏</div>
+                </div></div>
+                <div class="row"><label>收尾形状</label><div class="field">
+                  <div class="seg cseg" data-cfg="cdend"><span data-v="rectangle" class="on">矩形</span><span data-v="circle">圆形</span><span data-v="none">无</span></div>
+                  <div class="hint">文字放完后，粒子组成的最后形状</div>
+                </div></div>
+              </div>
+            </div>
+
+            <div class="form-card">
+              <div class="fc-head"><span class="fc-no">⑤</span><span class="fc-t">背景音乐</span><small>右上角 🎵 开关</small><span class="grow"></span><div class="switch on" id="musicSw"></div></div>
+              <div class="form">
+                <div class="row"><label>选一首歌</label><div class="field">
+                  <div class="mchips" id="bgmChips"></div>
+                  <div class="hint" id="mHint">yy 内置 11 首 + 你上传的音乐；多了可单独滚动</div>
+                  <div class="ph-acts"><div class="dice" id="btnLocalMusic">＋ 自选本地音乐（本页使用）</div></div>
+                </div></div>
+                <div class="row"><label>播放样式</label><div class="field">
+                  <div class="mode-chips" id="modeChips"></div>
+                  <div class="hint">右上角 🎵 转盘 / 表白页 🪟 悬浮窗 / 静音，三选一</div>
+                </div></div>
+              </div>
+            </div>
+
+            <div class="form-card std-card">
+              <div class="fc-head"><span class="fc-no">⑥</span><span class="fc-t">加一张照片</span><small>可选 · 部分模板支持</small></div>
+              <div class="ph-card" id="phBody"></div>
+            </div>
+
+          </div>
+        </div>
+        </div>
+        <div class="bottom-bar">
+          <div class="btn ghost" id="btnBackEdit">返回</div>
+          <div class="btn" id="btnGenerate">✨ 生成我的表白页</div>
+        </div>
+      </div>
+
+      <!-- RESULT -->
+      <div class="page" id="page-result" style="background:#111">
+        <div class="result-wrap"><iframe id="fullPreview" src="about:blank"></iframe></div>
+        <div class="result-bottom">
+          <div class="act" id="actSave"><span>💾</span>存到scdwy</div>
+          <div class="act" id="actCode"><span>📄</span>查看代码</div>
+          <div class="act" id="actCopy"><span>📋</span>复制代码</div>
+          <div class="act" id="actDown"><span>⬇️</span><span id="dlText">下载网页</span></div>
+          <div class="act" id="actSingle"><span>📄</span>单文件</div>
+          <div class="act" id="actLink"><span>🔗</span>复制配方</div>
+          <div class="act" id="actAgain"><span>🔄</span>重新编辑</div>
+        </div>
+        <div class="code-panel" id="codePanel">
+          <div class="cp-head"><span>网页源代码</span><button id="cpClose">收起</button></div>
+          <textarea id="codeArea" readonly></textarea>
+        </div>
+      </div>
+
+      <!-- WORKS -->
+      <div class="page" id="page-works">
+        <div class="works">
+          <div class="selbar" id="selbar">
+            <span>已选 <b id="selNum">0</b> 项</span>
+            <span class="grow"></span>
+            <div class="mini-btn" id="selAll">全选</div>
+            <div class="mini-btn" id="selCancel">取消</div>
+            <div class="mini-btn danger" id="selDel">删除所选</div>
+          </div>
+          <div class="works-bar">
+            <div class="cnt" id="workCnt">共 0 份作品</div>
+            <div class="acts">
+              <div class="mini-btn" id="btnExport">打包导出</div>
+              <div class="mini-btn" id="btnPick">批量管理</div>
+              <div class="mini-btn danger" id="btnClear">清空全部</div>
+            </div>
+          </div>
+          <div id="worksList"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tabbar" id="tabbar">
+      <div class="tab on" data-tab="home"><i>🌙</i>模板</div>
+      <div class="tab" data-tab="works"><i>📁</i>我的制作</div>
+    </div>
+
+    <!-- 音乐库抽屉 -->
+    <div class="sheet" id="musicSheet">
+      <div class="sh-head"><span>🎵 音乐库 · yy 文件夹</span><button id="msClose">关闭</button></div>
+      <div class="sh-body">
+        <div class="yybar">
+          <span>当前文件夹：<b id="yyName">未绑定</b></span>
+          <span class="sp"></span>
+          <div class="ybtn" id="btnBindYY">选择 yy</div>
+          <div class="ybtn ghost" id="btnSyncYY">同步写入</div>
+        </div>
+        <div class="upl" id="btnUpload">
+          ＋ 上传音乐（mp3 / m4a / wav / flac …）
+          <small>会自动存到 yy 文件夹，制作时可选用</small>
+        </div>
+        <input type="file" id="fileMusic" accept="audio/*,.mp3,.m4a,.wav,.flac,.aac,.ogg" multiple style="display:none">
+        <div class="mlist" id="musicList"></div>
+      </div>
+    </div>
+
+    <!-- 名言库抽屉 -->
+    <div class="sheet wide" id="quoteSheet">
+      <div class="sh-head"><span>✨ 名言库 · <b id="qTotal">0</b> 条</span><button id="qClose">关闭</button></div>
+      <div class="lib-tools">
+        <input class="lib-search" id="qSearch" placeholder="搜句子或作者…">
+        <div class="dice" id="qRand">🎲 随机</div>
+      </div>
+      <div class="lib-cats" id="qCats"></div>
+      <div class="sh-body lib-body" id="qList"></div>
+      <div class="lib-foot" id="qFoot"></div>
+    </div>
+
+    <!-- 表白语库抽屉 -->
+    <div class="sheet wide" id="loveSheet">
+      <div class="sh-head"><span>💌 表白语库 · <b id="lTotal">0</b> 条</span><button id="lClose">关闭</button></div>
+      <div class="lib-tools">
+        <input class="lib-search" id="lSearch" placeholder="搜索表白语…">
+        <div class="dice" id="lRand">🎲 随机</div>
+      </div>
+      <div class="lib-cats" id="lCats"></div>
+      <div class="sh-body lib-body" id="lList"></div>
+      <div class="lib-foot" id="lFoot"></div>
+    </div>
+
+    <!-- 节日语录选取（仅制作节日模板时打开） -->
+    <div class="sheet wide" id="festSheet">
+      <div class="sh-head"><span id="festTitle">🎊 节日语录</span><button id="festClose">关闭</button></div>
+      <div class="sh-body lib-body" id="festList"></div>
+      <div class="lib-foot" id="festFoot"></div>
+    </div>
+
+    <!-- 站点主题抽屉 -->
+    <div class="sheet wide" id="themeSheet">
+      <div class="sh-head"><span>🎨 站点主题 · 壁纸 · 特效</span><button id="thClose">关闭</button></div>
+      <div class="sh-body lib-body" id="thBody"></div>
+      <div class="lib-foot">3 套主题 · 5 种主页特效 · 静态 / 动态图片 / 视频壁纸</div>
+    </div>
+    <input type="file" id="filePhoto" class="hide-file" accept="image/*">
+    <input type="file" id="fileLocalMusic" class="hide-file" accept="audio/*,.mp3,.m4a,.wav,.flac,.aac,.ogg">
+    <input type="file" id="fileWall" accept="image/*,video/*,.gif,.webp,.apng,.mp4,.webm,.mov,.m4v" multiple>
+
+    <div class="fade-mask" id="mask"></div>
+    <div class="dialog" id="dialog">
+      <div class="dt" id="dlgText"></div>
+      <div class="db"><div id="dlgNo">取消</div><div id="dlgYes" class="ok">确定</div></div>
+    </div>
+    <!-- v3 站点悬浮音乐台 -->
+    <div class="fm-dock" id="fmDock">
+      <div class="fm-bubble" id="fmBubble">🎵</div>
+      <div class="fm-panel" id="fmPanel">
+        <div class="fm-head"><b>🎧 yy 音乐台</b><span class="x" id="fmClose">×</span></div>
+        <div class="fm-now" id="fmNow">选一首歌吧</div>
+        <div class="fm-sub" id="fmSub">yy 文件夹内置音乐 · 翻页不中断</div>
+        <div class="fm-ctrl">
+          <div class="b" id="fmPrev">⏮</div><div class="b main" id="fmPlay">▶</div><div class="b" id="fmNext">⏭</div>
+          <div class="bar" id="fmBar"><i id="fmFill"></i></div>
+        </div>
+        <div class="fm-time"><span id="fmT0">0:00</span><span id="fmT1">0:00</span></div>
+        <div class="fm-vol">音量<input type="range" id="fmVol" min="0" max="1" step="0.05" value="0.6"></div>
+        <div class="fm-list" id="fmList"></div>
+      </div>
+      <audio id="fmAudio" preload="none"></audio>
+    </div>
+
+    <div class="toast" id="toast"></div>
+  </div>
+</div>
+
+<script src="js/core.js"></script>
+<script src="js/loader.js"></script>
+</body>
+</html>
